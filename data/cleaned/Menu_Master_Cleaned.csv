@@ -1,0 +1,49 @@
+Item_ID,Item_Name,Main_Category,Sub_Category,Selling_Price,Cost_Price,Is_Active
+ITM001,Chicken Biryani,Chicken,Biryani,320,168,Yes
+ITM002,Chicken 65,Chicken,Starter,280,144,Yes
+ITM003,Butter Chicken,Chicken,Curry,340,179,Yes
+ITM004,Chicken Fried Rice,Chicken,Rice,240,119,Yes
+ITM005,Chicken Tikka,Chicken,Starter,310,163,Yes
+ITM006,Chicken Curry,Chicken,Curry,290,151,Yes
+ITM007,Pepper Chicken,Chicken,Starter,300,158,Yes
+ITM008,Chicken Noodles,Chicken,Noodles,245,120,Yes
+ITM009,Veg Biryani,Veg,Biryani,220,106,Yes
+ITM010,Paneer Butter Masala,Veg,Curry,280,134,Yes
+ITM011,Veg Fried Rice,Veg,Rice,190,88,Yes
+ITM012,Gobi Manchurian,Veg,Starter,210,99,Yes
+ITM013,Dal Tadka,Veg,Curry,180,76,Yes
+ITM014,Mushroom Masala,Veg,Curry,245,116,Yes
+ITM015,Veg Noodles,Veg,Noodles,195,91,Yes
+ITM016,Paneer Tikka,Veg,Starter,270,129,Yes
+ITM017,Fish Fry,Seafood,Starter,350,194,Yes
+ITM018,Apollo Fish,Seafood,Starter,370,205,Yes
+ITM019,Prawn Biryani,Seafood,Biryani,390,221,Yes
+ITM020,Prawn Curry,Seafood,Curry,380,214,Yes
+ITM021,Fish Curry,Seafood,Curry,340,189,Yes
+ITM022,Idli,Breakfast,South Indian,80,28,Yes
+ITM023,Masala Dosa,Breakfast,South Indian,130,48,Yes
+ITM024,Poori Bhaji,Breakfast,South Indian,120,44,Yes
+ITM025,Upma,Breakfast,South Indian,95,32,Yes
+ITM026,Pesarattu,Breakfast,South Indian,140,52,Yes
+ITM027,Plain Naan,Bread,Naan,55,18,Yes
+ITM028,Butter Naan,Bread,Naan,70,23,Yes
+ITM029,Garlic Naan,Bread,Naan,85,28,Yes
+ITM030,Tandoori Roti,Bread,Roti,45,14,Yes
+ITM031,Butter Roti,Bread,Roti,55,18,Yes
+ITM032,Chapati,Bread,Roti,40,12,Yes
+ITM033,Tea,Beverages,Hot Beverage,40,12,Yes
+ITM034,Coffee,Beverages,Hot Beverage,55,17,Yes
+ITM035,Fresh Lime Soda,Beverages,Cold Beverage,80,25,Yes
+ITM036,Mango Lassi,Beverages,Cold Beverage,110,42,Yes
+ITM037,Buttermilk,Beverages,Cold Beverage,60,20,Yes
+ITM038,Water Bottle,Beverages,Packaged,30,15,Yes
+ITM039,Soft Drink,Beverages,Cold Beverage,60,28,Yes
+ITM040,Fresh Orange Juice,Beverages,Juice,120,48,Yes
+ITM041,Gulab Jamun,Desserts,Indian Sweet,90,32,Yes
+ITM042,Vanilla Ice Cream,Desserts,Ice Cream,100,40,Yes
+ITM043,Chocolate Ice Cream,Desserts,Ice Cream,110,44,Yes
+ITM044,Double Ka Meetha,Desserts,Indian Sweet,130,48,Yes
+ITM045,Fruit Salad,Desserts,Fresh Dessert,120,45,Yes
+ITM046,Rasmalai,Desserts,Indian Sweet,140,55,Yes
+ITM047,Brownie With Ice Cream,Desserts,Western Dessert,180,72,Yes
+ITM048,Caramel Custard,Desserts,Western Dessert,150,58,Yes
