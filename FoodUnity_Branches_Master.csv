@@ -1,0 +1,4 @@
+Branch_ID,Branch_Name,City,Location_Type,Seating_Capacity,Capital_Invested,Monthly_Fixed_Cost,Procurement_Cluster,Primary_Vendor
+BR001,FoodUnity Visakhapatnam ,Visakhapatnam,Tourism + Urban,100,1500000,150000,Coastal Cluster,Vizag Agro & Marine Central
+BR002,FoodUnity Araku Valley,Araku Valley,Tourism Destination,100,1500000,150000,Coastal Cluster (Hill Transit),Vizag Agro & Marine Central (Shared)
+BR003,FoodUnity Vijayawada ,Vijayawada,Commercial + Residential,100,1500000,150000,Krishna-Guntur Cluster,Vijayawada Central Traders (Independent)
